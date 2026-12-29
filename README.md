@@ -19,6 +19,13 @@ If you encounter bugs or wish to contribute:
 <details>
   <summary></summary>
   
+### 2.3.0—26.x
+* Added support for Minecraft 26.4.x
+* Updated Fabric Loader to 0.20.1 (required for 26.4.x)
+* Fixed scrolling in chat, the creative inventory and other menus changing the selected slot while the tenth slot was selected
+* Added compatibility with DisableHotbarWrap, making the tenth slot the right-hand end of the hotbar when scrolling
+* Added compatibility with Raised, moving the tenth slot along with the rest of the hotbar
+* Added compatibility with Smooth Scrolling, animating the selector when moving to and from the tenth slot by scrolling or hotkeys
 ### 2.2.0—26.x
 * Added support for Minecraft 26.3
 * Updated Fabric Loader to 0.19.5 (required for 26.3)
